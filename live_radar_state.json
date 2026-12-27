@@ -36,18 +36,18 @@
       "4215",
       "0331",
       "2308",
-      ""
+      "3957"
     ],
     "g6": [
-      "",
-      "",
-      ""
+      "629",
+      "753",
+      "998"
     ],
     "g7": [
-      "",
-      "",
-      "",
-      ""
+      "07",
+      "39",
+      "59",
+      "65"
     ]
   },
   "highlight_positions": {
@@ -630,15 +630,15 @@
       "tooltip": "G5.5 vị trí 2: Đuôi 3 (2d, 3/5 kỳ) | 🔥 ƯU TIÊN 2d (Săn Nổ Ngày 3)"
     }
   },
-  "filled_count": 18,
+  "filled_count": 19,
   "total_count": 19,
   "is_g5_finished": true,
   "is_g5_5_done": true,
-  "is_g5_6_done": false,
+  "is_g5_6_done": true,
   "is_locked": true,
-  "radar_status": "LOCKED_G5",
-  "status_text": "🔒 ĐÃ CHỐT KHÓA TẠI G5.5 - VÀO TIỀN NGAY TRƯỚC 18H28!",
-  "lock_badge": "🔒 ĐÃ KHÓA CHỐT DÀN (G5.5)",
+  "radar_status": "FINISHED_RESULT",
+  "status_text": "ĐÃ HOÀN TẤT KỲ QUAY (ĐỀ VỀ 68)",
+  "lock_badge": "🎯 ĐÃ CÓ KẾT QUẢ ĐỀ: 68",
   "top_1": "23",
   "lot_lon": "32",
   "song_thu_tru": [
@@ -3726,11 +3726,11 @@
       "top_rank": "❌ Loại bỏ (Ngoài N1)"
     }
   ],
-  "actual_de": "",
-  "actual_3d": "",
+  "actual_de": "68",
+  "actual_3d": "568",
   "dan_tinh_4cap": {
-    "target_date": "Chủ nhật ngày 27-12-2026",
-    "status_text": "ĐANG CÓ HIỆU LỰC (VÀO TIỀN TRƯỚC 18H15)",
+    "target_date": "Thứ hai ngày 28-12-2026",
+    "status_text": "ĐANG HIỆU LỰC CHO KỲ TỚI (VÀO TIỀN TRƯỚC 18H15 NGÀY 28/12)",
     "bach_thu": "23",
     "lot_lon": "32",
     "song_thu": [
@@ -3861,8 +3861,8 @@
     ]
   },
   "frame_transition": {
-    "last_result": "Kỳ gần nhất (Chủ nhật ngày 27-12-2026) Đề về đang quay: 🎯 ĐÃ TRÚNG N1 → RESET CHUYỂN CHU KỲ MỚI",
-    "status_badge": "ĐÃ TRÚNG N1 → RESET CẦU MỚI",
+    "last_result": "Kỳ gần nhất (Chủ nhật ngày 27-12-2026) Đề về 68: ❌ TRƯỢT N1 → GIỮ NGUYÊN KHUNG, ĐÁNH N2 (36 SỐ)",
+    "status_badge": "ĐANG ĐÁNH N2 (36 SỐ)",
     "dan_n1": [
       "00",
       "01",
@@ -4019,6 +4019,109 @@
   "history_records": [
     {
       "stt": 1,
+      "date": "Chủ nhật ngày 27-12-2026",
+      "de": "68",
+      "actual_3d": "568",
+      "top_1": "23",
+      "lot_lon": "32",
+      "song_thu": [
+        "23",
+        "32"
+      ],
+      "hit_top_1": false,
+      "hit_lot_lon": false,
+      "hit_song_thu": false,
+      "top_4": [
+        "23",
+        "42",
+        "69",
+        "29"
+      ],
+      "hit_top_4": false,
+      "dan_9_so": [
+        "06",
+        "23",
+        "24",
+        "29",
+        "49",
+        "56",
+        "62",
+        "69",
+        "79"
+      ],
+      "pred_heads": "2, 4, 6",
+      "pred_tails": "3, 9, 2",
+      "hit_dan_9": false,
+      "dan_lot": [
+        "00",
+        "01",
+        "03",
+        "05",
+        "06",
+        "08",
+        "10",
+        "12",
+        "14",
+        "15",
+        "16",
+        "17",
+        "19",
+        "21",
+        "24",
+        "26",
+        "28",
+        "30",
+        "32",
+        "33",
+        "35",
+        "37",
+        "38",
+        "41",
+        "44",
+        "46",
+        "47",
+        "49",
+        "50",
+        "51",
+        "53",
+        "55",
+        "56",
+        "60",
+        "62",
+        "64",
+        "65",
+        "67",
+        "71",
+        "73",
+        "74",
+        "76",
+        "78",
+        "79",
+        "80",
+        "82",
+        "83",
+        "85",
+        "87",
+        "88",
+        "91",
+        "92",
+        "94",
+        "96",
+        "97",
+        "99"
+      ],
+      "hit_dan_lot": false,
+      "hit_n1": false,
+      "top3_cang": [
+        "0",
+        "6",
+        "5"
+      ],
+      "hit_cang_tt": false,
+      "hit_cang_bt": false
+    },
+    {
+      "stt": 2,
       "date": "Thứ bảy ngày 26-12-2026",
       "de": "36",
       "actual_3d": "936",
@@ -4121,7 +4224,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 2,
+      "stt": 3,
       "date": "Thứ sáu ngày 25-12-2026",
       "de": "16",
       "actual_3d": "716",
@@ -4224,7 +4327,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 3,
+      "stt": 4,
       "date": "Thứ năm ngày 24-12-2026",
       "de": "56",
       "actual_3d": "156",
@@ -4327,7 +4430,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 4,
+      "stt": 5,
       "date": "Thứ tư ngày 23-12-2026",
       "de": "22",
       "actual_3d": "622",
@@ -4430,7 +4533,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 5,
+      "stt": 6,
       "date": "Thứ ba ngày 22-12-2026",
       "de": "22",
       "actual_3d": "422",
@@ -4533,7 +4636,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 6,
+      "stt": 7,
       "date": "Thứ hai ngày 21-12-2026",
       "de": "35",
       "actual_3d": "735",
@@ -4636,7 +4739,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 7,
+      "stt": 8,
       "date": "Chủ nhật ngày 20-12-2026",
       "de": "95",
       "actual_3d": "795",
@@ -4739,7 +4842,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 8,
+      "stt": 9,
       "date": "Thứ bảy ngày 19-12-2026",
       "de": "47",
       "actual_3d": "347",
@@ -4842,7 +4945,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 9,
+      "stt": 10,
       "date": "Thứ sáu ngày 18-12-2026",
       "de": "03",
       "actual_3d": "203",
@@ -4945,7 +5048,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 10,
+      "stt": 11,
       "date": "Thứ năm ngày 17-12-2026",
       "de": "37",
       "actual_3d": "737",
@@ -5048,7 +5151,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 11,
+      "stt": 12,
       "date": "Thứ tư ngày 16-12-2026",
       "de": "79",
       "actual_3d": "379",
@@ -5151,7 +5254,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 12,
+      "stt": 13,
       "date": "Thứ ba ngày 15-12-2026",
       "de": "41",
       "actual_3d": "241",
@@ -5254,7 +5357,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 13,
+      "stt": 14,
       "date": "Thứ hai ngày 14-12-2026",
       "de": "37",
       "actual_3d": "437",
@@ -5357,7 +5460,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 14,
+      "stt": 15,
       "date": "Chủ nhật ngày 13-12-2026",
       "de": "08",
       "actual_3d": "008",
@@ -5460,7 +5563,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 15,
+      "stt": 16,
       "date": "Thứ bảy ngày 12-12-2026",
       "de": "11",
       "actual_3d": "211",
@@ -5563,7 +5666,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 16,
+      "stt": 17,
       "date": "Thứ sáu ngày 11-12-2026",
       "de": "71",
       "actual_3d": "871",
@@ -5666,7 +5769,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 17,
+      "stt": 18,
       "date": "Thứ năm ngày 10-12-2026",
       "de": "51",
       "actual_3d": "951",
@@ -5769,7 +5872,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 18,
+      "stt": 19,
       "date": "Thứ tư ngày 09-12-2026",
       "de": "77",
       "actual_3d": "177",
@@ -5872,7 +5975,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 19,
+      "stt": 20,
       "date": "Thứ ba ngày 08-12-2026",
       "de": "85",
       "actual_3d": "985",
@@ -5975,7 +6078,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 20,
+      "stt": 21,
       "date": "Thứ hai ngày 07-12-2026",
       "de": "23",
       "actual_3d": "923",
@@ -6078,7 +6181,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 21,
+      "stt": 22,
       "date": "Chủ nhật ngày 06-12-2026",
       "de": "49",
       "actual_3d": "649",
@@ -6181,7 +6284,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 22,
+      "stt": 23,
       "date": "Thứ bảy ngày 05-12-2026",
       "de": "16",
       "actual_3d": "016",
@@ -6284,7 +6387,7 @@
       "hit_cang_bt": true
     },
     {
-      "stt": 23,
+      "stt": 24,
       "date": "Thứ sáu ngày 04-12-2026",
       "de": "20",
       "actual_3d": "320",
@@ -6387,7 +6490,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 24,
+      "stt": 25,
       "date": "Thứ năm ngày 03-12-2026",
       "de": "68",
       "actual_3d": "768",
@@ -6490,7 +6593,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 25,
+      "stt": 26,
       "date": "Thứ tư ngày 02-12-2026",
       "de": "04",
       "actual_3d": "304",
@@ -6593,7 +6696,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 26,
+      "stt": 27,
       "date": "Thứ ba ngày 01-12-2026",
       "de": "39",
       "actual_3d": "839",
@@ -6696,7 +6799,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 27,
+      "stt": 28,
       "date": "Thứ hai ngày 30-11-2026",
       "de": "69",
       "actual_3d": "369",
@@ -6799,7 +6902,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 28,
+      "stt": 29,
       "date": "Chủ nhật ngày 29-11-2026",
       "de": "12",
       "actual_3d": "612",
@@ -6902,7 +7005,7 @@
       "hit_cang_bt": false
     },
     {
-      "stt": 29,
+      "stt": 30,
       "date": "Thứ bảy ngày 28-11-2026",
       "de": "91",
       "actual_3d": "191",
@@ -7003,129 +7106,26 @@
       ],
       "hit_cang_tt": false,
       "hit_cang_bt": false
-    },
-    {
-      "stt": 30,
-      "date": "Thứ sáu ngày 27-11-2026",
-      "de": "34",
-      "actual_3d": "334",
-      "top_1": "43",
-      "lot_lon": "34",
-      "song_thu": [
-        "43",
-        "34"
-      ],
-      "hit_top_1": false,
-      "hit_lot_lon": true,
-      "hit_song_thu": true,
-      "top_4": [
-        "43",
-        "98",
-        "45",
-        "93"
-      ],
-      "hit_top_4": false,
-      "dan_9_so": [
-        "09",
-        "18",
-        "32",
-        "34",
-        "45",
-        "48",
-        "63",
-        "89",
-        "93"
-      ],
-      "pred_heads": "9, 3, 4",
-      "pred_tails": "2, 3, 8",
-      "hit_dan_9": true,
-      "dan_lot": [
-        "00",
-        "02",
-        "04",
-        "05",
-        "07",
-        "09",
-        "11",
-        "13",
-        "14",
-        "16",
-        "18",
-        "19",
-        "20",
-        "22",
-        "23",
-        "25",
-        "27",
-        "28",
-        "31",
-        "32",
-        "34",
-        "36",
-        "37",
-        "39",
-        "40",
-        "41",
-        "46",
-        "48",
-        "50",
-        "52",
-        "54",
-        "55",
-        "57",
-        "59",
-        "61",
-        "63",
-        "64",
-        "66",
-        "68",
-        "69",
-        "70",
-        "72",
-        "73",
-        "75",
-        "77",
-        "78",
-        "81",
-        "82",
-        "84",
-        "86",
-        "87",
-        "89",
-        "90",
-        "91",
-        "95",
-        "96"
-      ],
-      "hit_dan_lot": true,
-      "hit_n1": true,
-      "top3_cang": [
-        "3",
-        "8",
-        "6"
-      ],
-      "hit_cang_tt": true,
-      "hit_cang_bt": false
     }
   ],
   "history_summary": {
     "total_evals": 30,
     "top1_hits": 1,
     "top1_rate": 3.33,
-    "song_thu_hits": 3,
-    "song_thu_rate": 10.0,
+    "song_thu_hits": 2,
+    "song_thu_rate": 6.67,
     "top4_hits": 2,
     "top4_rate": 6.67,
-    "dan9_hits": 5,
-    "dan9_rate": 16.67,
-    "lot_hits": 17,
-    "lot_rate": 56.67,
-    "n1_hits": 19,
-    "n1_rate": 63.33,
-    "cang_tt_hits": 4,
-    "cang_tt_rate": 13.33,
+    "dan9_hits": 4,
+    "dan9_rate": 13.33,
+    "lot_hits": 16,
+    "lot_rate": 53.33,
+    "n1_hits": 18,
+    "n1_rate": 60.0,
+    "cang_tt_hits": 3,
+    "cang_tt_rate": 10.0,
     "cang_bt_hits": 1,
     "cang_bt_rate": 3.33
   },
-  "last_updated": "18:22:44 27/12/2026"
+  "last_updated": "18:31:51 27/12/2026"
 }
